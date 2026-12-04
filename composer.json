@@ -1,0 +1,21 @@
+{
+    "name": "hryvinskyi/magento2-delivery-services-pack",
+    "version": "1.0.0",
+    "description": "Delivery Services for Magento 2 in one package: the shipping carrier with its pricing rules and delivery dates, its API contracts and its admin screens.",
+    "type": "metapackage",
+    "require": {
+        "magento/framework": "*",
+        "hryvinskyi/magento2-delivery-services": "1.0.0",
+        "hryvinskyi/magento2-delivery-services-admin-ui": "1.0.0",
+        "hryvinskyi/magento2-delivery-services-api": "1.0.0"
+    },
+    "license": [
+        "MIT"
+    ],
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ]
+}
